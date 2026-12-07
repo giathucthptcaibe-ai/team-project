@@ -15,6 +15,6 @@ Dự án xây dựng kiến trúc Microservices kết hợp nhiều dịch vụ 
 
 ## 3. Hướng dẫn chạy dự án
 ```bash
-git clone [https://github.com/giathucthptcaibe-ai/team-project.git](https://github.com/giathucthptcaibe-ai/team-project.git)
+git clone https://github.com/giathucthptcaibe-ai/team-project.git
 cd team-project
 docker compose up -d
