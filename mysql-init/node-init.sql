@@ -1,0 +1,10 @@
+﻿CREATE TABLE IF NOT EXISTS products (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    price DECIMAL(10,2) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+INSERT INTO products (name, price) VALUES 
+('Giay Nike Air Force 1', 2500000.00),
+('Giay Adidas Ultraboost', 3200000.00);

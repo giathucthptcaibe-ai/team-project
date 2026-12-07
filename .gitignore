@@ -1,0 +1,6 @@
+﻿/laravel-app/vendor/
+/laravel-app/.env
+/node-app/node_modules/
+/react-frontend/node_modules/
+/react-frontend/dist/
+.env
